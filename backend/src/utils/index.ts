@@ -8,4 +8,13 @@
  * Centralizes all utility function exports.
  */
 
-export { successResponse } from './response';
+export { successResponse, errorResponse } from './response';
+export {
+  dbRequest,
+  getPool,
+  beginTransaction,
+  commitTransaction,
+  rollbackTransaction,
+  ExpectedReturn,
+} from './database';
+export type { IRecordSet } from './database';
